@@ -1,0 +1,12 @@
+关闭了“代码补充建议”如果要打开：https://blog.csdn.net/2302_76846184/article/details/146244105
+
+1、数据类型：
+    整形：int short long  longlong （unsigned）
+    浮点数：float double
+    字符：char
+    算字节：sizeof
+
+2、进制
+    二进制：0b做前缀
+    八进制：0做前缀
+    十六进制：0x做前缀、10用“a”表示、abcdef

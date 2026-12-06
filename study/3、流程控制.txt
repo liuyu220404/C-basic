@@ -1,0 +1,42 @@
+1、选择
+    1\ if else:
+            if (score >= 90) {
+                printf("等级：优秀\n");
+            } else if (score >= 80) {
+                printf("等级：良好\n");
+            }
+             else {
+                printf("等级：不及格\n");
+            }
+    2\ switch ()   
+            switch (day) 
+            {
+                case 1:
+                    printf("星期一\n");
+                    break;
+                case 2:
+                case 3:                       /* 多个 case 共用一段代码 */
+                    printf("周末\n");
+                    break;
+                default:
+                    printf("无效的输入\n");
+            }
+        case 有穿刺效果
+    3\ int max = (a > b) ? a : b;
+
+2、循环
+    1\ for 
+             for (int i = 1; i <= 5; i++)
+            {
+                printf("%d ", i);
+            }
+    2\ while 
+    3\ do while 
+            do {
+                printf("这行至少输出一次，n = %d\n", n);
+                n++;
+                } while (n < 3);
+    4\ break    结束整个循环------只用于swich和循环
+       continue 跳出本次循环------只用于循环
+        goto a;但是一般不用goto因为会显得混乱
+    

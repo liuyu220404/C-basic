@@ -1,0 +1,61 @@
+1、函数就是程序中独立的功能（代码打包）
+
+2、函数要写主函数前面
+
+3、带有参数的函数
+            void sum(int a,int b)//这里是形参
+            {
+                int sum = a + b;
+                printf("两数之和是：%d", sum);
+            }
+
+            int main() 
+            {
+                sum(40,50);//这里是实参，必须一一对应
+                return 0;
+            }
+ 4、带有返回值的函数
+            返回值类型 score(int a,int b)
+            {
+                int score = a + b;
+                return 返回值;
+            }
+
+5、如何去定义一个函数：1、为了干什么？确定函数体
+                     2、需要什么才能完成？确定形参
+                     3、运行完函数是否需要继续使用？用的话确定返回值、返回类型
+                                                 不用的话，类型使用void
+
+6、注意事项
+            函数名不能重复
+            函数与函数之间是平级关系，不能嵌套定义
+            自定义函数写在main函数的下面，需要在上方申明
+            return下面，不能编写代码，永远执行不到，属于无效的代码
+            函数的返回值类型为void，表示没有返回值，return可以省略不写
+            如果书写了return，后面不能跟具体的数据，仅表示结束函数   
+
+7、math 函数#include <math.h>
+            pow()幂
+            sqrt()平方根
+            abs()取绝对值
+
+  time.h函数 long long res = time(NULL);//获取当前时间
+
+8、找随机数：先srand(1);
+            再rand()
+            解决结果固定：用变化的的数据充当种子：srand(time(NULL))
+            设置随机数范围:举个例子生成7-27的随机数
+            #include<stdio.h>
+            #include<stdlib.h>
+            #include<time.h>
+
+            //需求是生成的7-27的随机数
+            //限制范围：包头不包尾（求7-26）、尾巴减开头（26-7=19）、修改代码
+            int main()
+            {
+                
+                srand(time(NULL));
+                int a = rand()%19+7;
+                printf("%d", a);
+                return 0;
+            }
